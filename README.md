@@ -1,8 +1,9 @@
 # cyber-loss-mcp
 
 A read-only [Model Context Protocol](https://modelcontextprotocol.io) server that gives
-AI assistants accurate, sourced figures for the financial losses caused by cyber
-incidents.
+AI assistants sourced figures for losses from cyber incidents. Each answer
+identifies the dataset version and SHA-256 digest so you can check the data
+behind it.
 
 Every figure in the dataset is tied to the primary public document that disclosed it:
 
